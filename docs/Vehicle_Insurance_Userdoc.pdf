@@ -1,0 +1,530 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R] /Count 11 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Length 1269 >>
+stream
+0.050 0.120 0.200 rg 0.00 0.00 595.00 842.00 re f
+0.000 0.480 0.660 rg 0.00 0.00 595.00 210.00 re f
+1.000 1.000 1.000 rg BT /F2 34 Tf 1 0 0 1 70.00 650.00 Tm (Vehicle Insurance) Tj ET
+1.000 1.000 1.000 rg BT /F2 34 Tf 1 0 0 1 70.00 610.00 Tm (Management System) Tj ET
+0.000 0.820 1.000 RG 2.00 w 70.00 585.00 m 410.00 585.00 l S
+0.850 0.960 1.000 rg BT /F2 22 Tf 1 0 0 1 70.00 548.00 Tm (User Documentation) Tj ET
+0.750 0.860 0.940 rg BT /F1 13 Tf 1 0 0 1 70.00 520.00 Tm (Admin Portal and Underwriter Portal) Tj ET
+0.090 0.180 0.290 rg 0.000 0.550 0.750 RG 1.00 w 70.00 380.00 455.00 104.00 re B
+0.000 0.820 1.000 rg BT /F2 10 Tf 1 0 0 1 92.00 444.00 Tm (Project) Tj ET
+1.000 1.000 1.000 rg BT /F1 10 Tf 1 0 0 1 190.00 444.00 Tm (Transit - Insure Your Ride) Tj ET
+0.000 0.820 1.000 rg BT /F2 10 Tf 1 0 0 1 92.00 418.00 Tm (Version) Tj ET
+1.000 1.000 1.000 rg BT /F1 10 Tf 1 0 0 1 190.00 418.00 Tm (1.0) Tj ET
+0.000 0.820 1.000 rg BT /F2 10 Tf 1 0 0 1 92.00 392.00 Tm (Date) Tj ET
+1.000 1.000 1.000 rg BT /F1 10 Tf 1 0 0 1 190.00 392.00 Tm (27 May 2026) Tj ET
+0.780 0.880 0.940 rg BT /F1 10 Tf 1 0 0 1 70.00 120.00 Tm (Prepared as a user guide for daily vehicle insurance operations.) Tj ET
+0.750 0.860 0.940 rg BT /F1 8 Tf 1 0 0 1 485.00 28.00 Tm (Page 1 of 11) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 3927 >>
+stream
+0.000 0.450 0.650 rg BT /F2 9 Tf 1 0 0 1 52.00 806.00 Tm (Vehicle Insurance Management System) Tj ET
+0.450 0.500 0.560 rg BT /F1 9 Tf 1 0 0 1 427.00 806.00 Tm (User Documentation) Tj ET
+0.000 0.550 0.750 RG 0.80 w 52.00 794.00 m 543.00 794.00 l S
+0.050 0.170 0.280 rg BT /F2 19 Tf 1 0 0 1 52.00 778.00 Tm (Table of Contents) Tj ET
+0.000 0.550 0.750 RG 1.20 w 52.00 752.00 m 543.00 752.00 l S
+0.900 0.960 0.980 rg 0.780 0.840 0.900 RG 0.50 w 52.00 724.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F2 9 Tf 1 0 0 1 58.00 732.00 Tm (Page) Tj ET
+0.080 0.160 0.220 rg BT /F2 9 Tf 1 0 0 1 128.00 732.00 Tm (Section) Tj ET
+0.980 0.990 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 700.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 708.00 Tm (1) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 128.00 708.00 Tm (Cover Page) Tj ET
+1.000 1.000 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 676.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 684.00 Tm (2) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 128.00 684.00 Tm (Table of Contents) Tj ET
+0.980 0.990 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 652.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 660.00 Tm (3) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 128.00 660.00 Tm (Application Overview) Tj ET
+1.000 1.000 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 628.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 636.00 Tm (4) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 128.00 636.00 Tm (Login and Portal Selection) Tj ET
+0.980 0.990 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 604.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 612.00 Tm (5) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 128.00 612.00 Tm (Admin Dashboard and Underwriter Creation) Tj ET
+1.000 1.000 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 580.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 588.00 Tm (6) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 128.00 588.00 Tm (Admin Underwriter Management) Tj ET
+0.980 0.990 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 556.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 564.00 Tm (7) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 128.00 564.00 Tm (Admin Vehicle Lookup) Tj ET
+1.000 1.000 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 532.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 540.00 Tm (8) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 128.00 540.00 Tm (Underwriter Dashboard and New Policy) Tj ET
+0.980 0.990 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 508.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 516.00 Tm (9) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 128.00 516.00 Tm (Policy Renewal and Policy Type Update) Tj ET
+1.000 1.000 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 484.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 492.00 Tm (10) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 128.00 492.00 Tm (View Policies, Invoice Download, and Delete Poli) Tj ET
+0.980 0.990 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 460.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 468.00 Tm (11) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 128.00 468.00 Tm (Validation Rules and Troubleshooting) Tj ET
+0.940 0.980 1.000 rg 0.550 0.780 0.880 RG 0.80 w 52.00 394.00 491.00 42.00 re B
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 64.00 422.00 Tm (Note) Tj ET
+0.130 0.170 0.220 rg BT /F1 9 Tf 1 0 0 1 104.00 422.00 Tm (This document follows the reference user-document format and keeps the same) Tj ET
+0.130 0.170 0.220 rg BT /F1 9 Tf 1 0 0 1 104.00 409.00 Tm (11-page length for the Vehicle Insurance project.) Tj ET
+0.750 0.800 0.860 RG 0.50 w 52.00 44.00 m 543.00 44.00 l S
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 52.00 28.00 Tm (Transit - Insure Your Ride) Tj ET
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 485.00 28.00 Tm (Page 2 of 11) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 4226 >>
+stream
+0.000 0.450 0.650 rg BT /F2 9 Tf 1 0 0 1 52.00 806.00 Tm (Vehicle Insurance Management System) Tj ET
+0.450 0.500 0.560 rg BT /F1 9 Tf 1 0 0 1 427.00 806.00 Tm (User Documentation) Tj ET
+0.000 0.550 0.750 RG 0.80 w 52.00 794.00 m 543.00 794.00 l S
+0.050 0.170 0.280 rg BT /F2 19 Tf 1 0 0 1 52.00 778.00 Tm (Application Overview) Tj ET
+0.000 0.550 0.750 RG 1.20 w 52.00 752.00 m 543.00 752.00 l S
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 730.00 Tm (The Vehicle Insurance Management System is a web application for maintaining vehicle) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 716.00 Tm (insurance policies, underwriter accounts, premium calculations, renewals, history, and) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 702.00 Tm (invoice downloads.) Tj ET
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 675.00 Tm (User Roles) Tj ET
+0.900 0.960 0.980 rg 0.780 0.840 0.900 RG 0.50 w 52.00 651.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F2 9 Tf 1 0 0 1 58.00 659.00 Tm (Role) Tj ET
+0.080 0.160 0.220 rg BT /F2 9 Tf 1 0 0 1 168.00 659.00 Tm (Main Responsibility) Tj ET
+0.980 0.990 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 627.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 635.00 Tm (Admin) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 168.00 635.00 Tm (Create, view, update password, delete underwrite) Tj ET
+1.000 1.000 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 603.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 611.00 Tm (Underwriter) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 168.00 611.00 Tm (Create, renew, update, view, invoice, and delete) Tj ET
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 565.00 Tm (Major Modules) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 547.00 Tm (-) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 547.00 Tm (Authentication and portal selection for Admin and Underwriter users.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 531.00 Tm (-) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 531.00 Tm (Admin account management for underwriters.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 515.00 Tm (-) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 515.00 Tm (Policy management covering new insurance, renewal, type update, viewing, invoice) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 501.00 Tm (download, and deletion.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 485.00 Tm (-) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 485.00 Tm (Dashboard cards and tables for quick operational summaries.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 469.00 Tm (-) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 469.00 Tm (Audit and policy history records for policy creation, renewal, type change, and) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 455.00 Tm (deletion.) Tj ET
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 425.00 Tm (Technology Summary) Tj ET
+0.900 0.960 0.980 rg 0.780 0.840 0.900 RG 0.50 w 52.00 401.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F2 9 Tf 1 0 0 1 58.00 409.00 Tm (Layer) Tj ET
+0.080 0.160 0.220 rg BT /F2 9 Tf 1 0 0 1 168.00 409.00 Tm (Technology) Tj ET
+0.980 0.990 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 377.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 385.00 Tm (Frontend) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 168.00 385.00 Tm (Angular standalone components with reactive and ) Tj ET
+1.000 1.000 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 353.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 361.00 Tm (Backend) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 168.00 361.00 Tm (Spring Boot REST API with JPA repositories.) Tj ET
+0.980 0.990 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 329.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 337.00 Tm (Database) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 168.00 337.00 Tm (H2 file database stored under backend data direc) Tj ET
+0.750 0.800 0.860 RG 0.50 w 52.00 44.00 m 543.00 44.00 l S
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 52.00 28.00 Tm (Transit - Insure Your Ride) Tj ET
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 485.00 28.00 Tm (Page 3 of 11) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 2892 >>
+stream
+0.000 0.450 0.650 rg BT /F2 9 Tf 1 0 0 1 52.00 806.00 Tm (Vehicle Insurance Management System) Tj ET
+0.450 0.500 0.560 rg BT /F1 9 Tf 1 0 0 1 427.00 806.00 Tm (User Documentation) Tj ET
+0.000 0.550 0.750 RG 0.80 w 52.00 794.00 m 543.00 794.00 l S
+0.050 0.170 0.280 rg BT /F2 19 Tf 1 0 0 1 52.00 778.00 Tm (Login and Portal Selection) Tj ET
+0.000 0.550 0.750 RG 1.20 w 52.00 752.00 m 543.00 752.00 l S
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 730.00 Tm (The application starts from the login page. Users first select the required portal, then) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 716.00 Tm (enter the credentials for that role.) Tj ET
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 689.00 Tm (Admin Login) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 671.00 Tm (1.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 671.00 Tm (Open the application URL in the browser.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 655.00 Tm (2.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 655.00 Tm (Select Admin Portal.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 639.00 Tm (3.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 639.00 Tm (Enter username admin and password admin123 for the seeded admin account.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 623.00 Tm (4.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 623.00 Tm (Click Sign In to open the Admin Dashboard.) Tj ET
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 593.00 Tm (Underwriter Login) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 575.00 Tm (1.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 575.00 Tm (Select Underwriter Portal.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 559.00 Tm (2.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 559.00 Tm (Enter the Underwriter ID, for example UW001 or the generated underwriter code.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 543.00 Tm (3.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 543.00 Tm (Enter the password assigned by the admin.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 527.00 Tm (4.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 527.00 Tm (After successful login, the Underwriter Dashboard opens.) Tj ET
+0.940 0.980 1.000 rg 0.550 0.780 0.880 RG 0.80 w 52.00 469.00 491.00 42.00 re B
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 64.00 497.00 Tm (Note) Tj ET
+0.130 0.170 0.220 rg BT /F1 9 Tf 1 0 0 1 104.00 497.00 Tm (Use the Logout button in the top-right corner to end the current session) Tj ET
+0.130 0.170 0.220 rg BT /F1 9 Tf 1 0 0 1 104.00 484.00 Tm (before switching roles.) Tj ET
+0.750 0.800 0.860 RG 0.50 w 52.00 44.00 m 543.00 44.00 l S
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 52.00 28.00 Tm (Transit - Insure Your Ride) Tj ET
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 485.00 28.00 Tm (Page 4 of 11) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 2858 >>
+stream
+0.000 0.450 0.650 rg BT /F2 9 Tf 1 0 0 1 52.00 806.00 Tm (Vehicle Insurance Management System) Tj ET
+0.450 0.500 0.560 rg BT /F1 9 Tf 1 0 0 1 427.00 806.00 Tm (User Documentation) Tj ET
+0.000 0.550 0.750 RG 0.80 w 52.00 794.00 m 543.00 794.00 l S
+0.050 0.170 0.280 rg BT /F2 19 Tf 1 0 0 1 52.00 778.00 Tm (Admin Dashboard and Underwriter Creation) Tj ET
+0.000 0.550 0.750 RG 1.20 w 52.00 752.00 m 543.00 752.00 l S
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 722.00 Tm (Admin Dashboard) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 704.00 Tm (The Admin Dashboard shows operational summary cards such as registered underwriters,) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 690.00 Tm (active records, total policies, and expired policies. It also provides recent) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 676.00 Tm (underwriter details for quick review.) Tj ET
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 649.00 Tm (Create Underwriter) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 631.00 Tm (1.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 631.00 Tm (From the Admin sidebar, choose Create Underwriter.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 615.00 Tm (2.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 615.00 Tm (Review the auto-generated Underwriter ID.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 599.00 Tm (3.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 599.00 Tm (Enter name, date of birth, joining date, email, and password information.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 583.00 Tm (4.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 583.00 Tm (Submit the form to create both the underwriter profile and login user.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 567.00 Tm (5.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 567.00 Tm (Use Create Another to register a new underwriter after successful creation.) Tj ET
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 537.00 Tm (Important Validation) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 519.00 Tm (-) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 519.00 Tm (Mandatory fields must be filled before submission.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 503.00 Tm (-) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 503.00 Tm (Email format is checked before creating the account.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 487.00 Tm (-) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 487.00 Tm (Generated underwriter codes are used for Underwriter Portal login.) Tj ET
+0.750 0.800 0.860 RG 0.50 w 52.00 44.00 m 543.00 44.00 l S
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 52.00 28.00 Tm (Transit - Insure Your Ride) Tj ET
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 485.00 28.00 Tm (Page 5 of 11) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 2885 >>
+stream
+0.000 0.450 0.650 rg BT /F2 9 Tf 1 0 0 1 52.00 806.00 Tm (Vehicle Insurance Management System) Tj ET
+0.450 0.500 0.560 rg BT /F1 9 Tf 1 0 0 1 427.00 806.00 Tm (User Documentation) Tj ET
+0.000 0.550 0.750 RG 0.80 w 52.00 794.00 m 543.00 794.00 l S
+0.050 0.170 0.280 rg BT /F2 19 Tf 1 0 0 1 52.00 778.00 Tm (Admin Underwriter Management) Tj ET
+0.000 0.550 0.750 RG 1.20 w 52.00 752.00 m 543.00 752.00 l S
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 722.00 Tm (View All Underwriters) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 704.00 Tm (This screen allows the admin to search an underwriter by code and view details such as) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 690.00 Tm (name, status, joining date, and associated policy count.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 671.00 Tm (1.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 671.00 Tm (Open View All Underwriters from the sidebar.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 655.00 Tm (2.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 655.00 Tm (Enter an Underwriter Code and click Search.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 639.00 Tm (3.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 639.00 Tm (Review underwriter details and the policy table shown below the result.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 623.00 Tm (4.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 623.00 Tm (Use the Update Password shortcut when a password reset is required.) Tj ET
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 593.00 Tm (Update Password) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 575.00 Tm (1.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 575.00 Tm (Open Update Password.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 559.00 Tm (2.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 559.00 Tm (Search the underwriter account.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 543.00 Tm (3.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 543.00 Tm (Enter and confirm the new password.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 527.00 Tm (4.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 527.00 Tm (Submit to update the login password.) Tj ET
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 497.00 Tm (Delete Underwriter) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 479.00 Tm (The delete feature removes an underwriter after confirmation. The admin should verify) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 465.00 Tm (that the selected underwriter is correct before confirming deletion.) Tj ET
+0.750 0.800 0.860 RG 0.50 w 52.00 44.00 m 543.00 44.00 l S
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 52.00 28.00 Tm (Transit - Insure Your Ride) Tj ET
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 485.00 28.00 Tm (Page 6 of 11) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Length 3539 >>
+stream
+0.000 0.450 0.650 rg BT /F2 9 Tf 1 0 0 1 52.00 806.00 Tm (Vehicle Insurance Management System) Tj ET
+0.450 0.500 0.560 rg BT /F1 9 Tf 1 0 0 1 427.00 806.00 Tm (User Documentation) Tj ET
+0.000 0.550 0.750 RG 0.80 w 52.00 794.00 m 543.00 794.00 l S
+0.050 0.170 0.280 rg BT /F2 19 Tf 1 0 0 1 52.00 778.00 Tm (Admin Vehicle Lookup) Tj ET
+0.000 0.550 0.750 RG 1.20 w 52.00 752.00 m 543.00 752.00 l S
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 730.00 Tm (Vehicle Lookup helps the admin inspect all vehicle policies created under a selected) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 716.00 Tm (underwriter. This is useful for supervision and reporting.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 697.00 Tm (1.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 697.00 Tm (Open Vehicle Lookup from the Admin sidebar.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 681.00 Tm (2.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 681.00 Tm (Enter the Underwriter Code, for example UW001.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 665.00 Tm (3.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 665.00 Tm (Click View Vehicles.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 649.00 Tm (4.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 649.00 Tm (Review policy number, vehicle number, owner, insurance type, expiry date, and) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 635.00 Tm (status.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 619.00 Tm (5.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 619.00 Tm (Click Download in the Invoice column to download a policy invoice when) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 605.00 Tm (required.) Tj ET
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 575.00 Tm (Displayed Columns) Tj ET
+0.900 0.960 0.980 rg 0.780 0.840 0.900 RG 0.50 w 52.00 551.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F2 9 Tf 1 0 0 1 58.00 559.00 Tm (Column) Tj ET
+0.080 0.160 0.220 rg BT /F2 9 Tf 1 0 0 1 168.00 559.00 Tm (Meaning) Tj ET
+0.980 0.990 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 527.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 535.00 Tm (Policy#) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 168.00 535.00 Tm (Unique generated policy number.) Tj ET
+1.000 1.000 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 503.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 511.00 Tm (Vehicle) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 168.00 511.00 Tm (Registered vehicle number.) Tj ET
+0.980 0.990 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 479.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 487.00 Tm (Owner) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 168.00 487.00 Tm (Policy owner name.) Tj ET
+1.000 1.000 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 455.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 463.00 Tm (Type) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 168.00 463.00 Tm (Full or Third Party coverage.) Tj ET
+0.980 0.990 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 431.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 439.00 Tm (Invoice) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 168.00 439.00 Tm (Downloads the policy invoice as an HTML file.) Tj ET
+0.750 0.800 0.860 RG 0.50 w 52.00 44.00 m 543.00 44.00 l S
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 52.00 28.00 Tm (Transit - Insure Your Ride) Tj ET
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 485.00 28.00 Tm (Page 7 of 11) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 18 0 R >>
+endobj
+20 0 obj
+<< /Length 2975 >>
+stream
+0.000 0.450 0.650 rg BT /F2 9 Tf 1 0 0 1 52.00 806.00 Tm (Vehicle Insurance Management System) Tj ET
+0.450 0.500 0.560 rg BT /F1 9 Tf 1 0 0 1 427.00 806.00 Tm (User Documentation) Tj ET
+0.000 0.550 0.750 RG 0.80 w 52.00 794.00 m 543.00 794.00 l S
+0.050 0.170 0.280 rg BT /F2 19 Tf 1 0 0 1 52.00 778.00 Tm (Underwriter Dashboard and New Policy) Tj ET
+0.000 0.550 0.750 RG 1.20 w 52.00 752.00 m 543.00 752.00 l S
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 722.00 Tm (Underwriter Dashboard) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 704.00 Tm (The Underwriter Dashboard summarizes policies created by the underwriter and provides) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 690.00 Tm (quick actions for new insurance, renewal, policy type update, viewing, and deletion.) Tj ET
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 663.00 Tm (Create New Policy) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 645.00 Tm (1.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 645.00 Tm (Open New Insurance from the Underwriter sidebar.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 629.00 Tm (2.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 629.00 Tm (Confirm the auto-generated Policy ID.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 613.00 Tm (3.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 613.00 Tm (Enter vehicle number in AA-00-AA-0000 format.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 597.00 Tm (4.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 597.00 Tm (Enter owner name and a valid 10-digit Indian mobile number starting with 6, 7,) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 583.00 Tm (8, or 9.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 567.00 Tm (5.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 567.00 Tm (Select vehicle type and enter engine number, chassis number, purchase date,) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 553.00 Tm (and start date.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 537.00 Tm (6.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 537.00 Tm (Review the auto-calculated expiry date and premium amount.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 521.00 Tm (7.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 521.00 Tm (Click Create Policy.) Tj ET
+0.940 0.980 1.000 rg 0.550 0.780 0.880 RG 0.80 w 52.00 463.00 491.00 42.00 re B
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 64.00 491.00 Tm (Note) Tj ET
+0.130 0.170 0.220 rg BT /F1 9 Tf 1 0 0 1 104.00 491.00 Tm (Required messages are shown only after clicking Create Policy and only for) Tj ET
+0.130 0.170 0.220 rg BT /F1 9 Tf 1 0 0 1 104.00 478.00 Tm (the fields that are still empty.) Tj ET
+0.750 0.800 0.860 RG 0.50 w 52.00 44.00 m 543.00 44.00 l S
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 52.00 28.00 Tm (Transit - Insure Your Ride) Tj ET
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 485.00 28.00 Tm (Page 8 of 11) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 20 0 R >>
+endobj
+22 0 obj
+<< /Length 2896 >>
+stream
+0.000 0.450 0.650 rg BT /F2 9 Tf 1 0 0 1 52.00 806.00 Tm (Vehicle Insurance Management System) Tj ET
+0.450 0.500 0.560 rg BT /F1 9 Tf 1 0 0 1 427.00 806.00 Tm (User Documentation) Tj ET
+0.000 0.550 0.750 RG 0.80 w 52.00 794.00 m 543.00 794.00 l S
+0.050 0.170 0.280 rg BT /F2 19 Tf 1 0 0 1 52.00 778.00 Tm (Policy Renewal and Policy Type Update) Tj ET
+0.000 0.550 0.750 RG 1.20 w 52.00 752.00 m 543.00 752.00 l S
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 722.00 Tm (Renew Insurance) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 704.00 Tm (1.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 704.00 Tm (Open Renew Insurance.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 688.00 Tm (2.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 688.00 Tm (Choose a policy from the displayed policy list.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 672.00 Tm (3.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 672.00 Tm (Select renewal duration from 1 to 5 years.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 656.00 Tm (4.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 656.00 Tm (Review the calculated premium and discount.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 640.00 Tm (5.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 640.00 Tm (Confirm renewal to extend the policy expiry date.) Tj ET
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 610.00 Tm (Update Policy Type) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 592.00 Tm (1.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 592.00 Tm (Open Update Policy Type.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 576.00 Tm (2.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 576.00 Tm (Search by policy number.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 560.00 Tm (3.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 560.00 Tm (Review existing policy details.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 544.00 Tm (4.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 544.00 Tm (Change policy type from Full to Third Party if applicable.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 528.00 Tm (5.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 528.00 Tm (Submit the update.) Tj ET
+0.940 0.980 1.000 rg 0.550 0.780 0.880 RG 0.80 w 52.00 470.00 491.00 42.00 re B
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 64.00 498.00 Tm (Note) Tj ET
+0.130 0.170 0.220 rg BT /F1 9 Tf 1 0 0 1 104.00 498.00 Tm (A Third Party policy cannot be converted back to Full Insurance in the) Tj ET
+0.130 0.170 0.220 rg BT /F1 9 Tf 1 0 0 1 104.00 485.00 Tm (current workflow.) Tj ET
+0.750 0.800 0.860 RG 0.50 w 52.00 44.00 m 543.00 44.00 l S
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 52.00 28.00 Tm (Transit - Insure Your Ride) Tj ET
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 485.00 28.00 Tm (Page 9 of 11) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 22 0 R >>
+endobj
+24 0 obj
+<< /Length 2942 >>
+stream
+0.000 0.450 0.650 rg BT /F2 9 Tf 1 0 0 1 52.00 806.00 Tm (Vehicle Insurance Management System) Tj ET
+0.450 0.500 0.560 rg BT /F1 9 Tf 1 0 0 1 427.00 806.00 Tm (User Documentation) Tj ET
+0.000 0.550 0.750 RG 0.80 w 52.00 794.00 m 543.00 794.00 l S
+0.050 0.170 0.280 rg BT /F2 19 Tf 1 0 0 1 52.00 778.00 Tm (View Policies, Invoice Download, and Delete Policy) Tj ET
+0.000 0.550 0.750 RG 1.20 w 52.00 752.00 m 543.00 752.00 l S
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 722.00 Tm (View All Policies) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 704.00 Tm (1.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 704.00 Tm (Open View All Policies from the Underwriter sidebar.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 688.00 Tm (2.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 688.00 Tm (Browse all policies or search by Policy ID.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 672.00 Tm (3.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 672.00 Tm (Review policy number, vehicle number, owner, insurance type, expiry date, and) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 658.00 Tm (status.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 642.00 Tm (4.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 642.00 Tm (Use the Download button to generate the policy invoice.) Tj ET
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 612.00 Tm (Delete Policy) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 594.00 Tm (1.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 594.00 Tm (Open Delete Policy.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 578.00 Tm (2.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 578.00 Tm (Search or select the policy to delete.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 562.00 Tm (3.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 562.00 Tm (Enter a descriptive deletion reason.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 546.00 Tm (4.) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 76.00 546.00 Tm (Click Delete Policy and confirm the action in the modal.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 524.00 Tm (-) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 524.00 Tm (Deletion reason is mandatory and stored in policy history.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 508.00 Tm (-) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 508.00 Tm (Reason error clears as soon as the user starts entering a valid reason.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 492.00 Tm (-) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 492.00 Tm (The action is irreversible after final confirmation.) Tj ET
+0.750 0.800 0.860 RG 0.50 w 52.00 44.00 m 543.00 44.00 l S
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 52.00 28.00 Tm (Transit - Insure Your Ride) Tj ET
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 485.00 28.00 Tm (Page 10 of 11) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 24 0 R >>
+endobj
+26 0 obj
+<< /Length 4174 >>
+stream
+0.000 0.450 0.650 rg BT /F2 9 Tf 1 0 0 1 52.00 806.00 Tm (Vehicle Insurance Management System) Tj ET
+0.450 0.500 0.560 rg BT /F1 9 Tf 1 0 0 1 427.00 806.00 Tm (User Documentation) Tj ET
+0.000 0.550 0.750 RG 0.80 w 52.00 794.00 m 543.00 794.00 l S
+0.050 0.170 0.280 rg BT /F2 19 Tf 1 0 0 1 52.00 778.00 Tm (Validation Rules and Troubleshooting) Tj ET
+0.000 0.550 0.750 RG 1.20 w 52.00 752.00 m 543.00 752.00 l S
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 722.00 Tm (Validation Rules) Tj ET
+0.900 0.960 0.980 rg 0.780 0.840 0.900 RG 0.50 w 52.00 698.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F2 9 Tf 1 0 0 1 58.00 706.00 Tm (Field) Tj ET
+0.080 0.160 0.220 rg BT /F2 9 Tf 1 0 0 1 193.00 706.00 Tm (Rule) Tj ET
+0.980 0.990 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 674.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 682.00 Tm (Vehicle Number) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 193.00 682.00 Tm (Format AA-00-AA-0000.) Tj ET
+1.000 1.000 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 650.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 658.00 Tm (Owner Phone) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 193.00 658.00 Tm (10 digits, starts with 6, 7, 8, or 9.) Tj ET
+0.980 0.990 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 626.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 634.00 Tm (Engine Number) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 193.00 634.00 Tm (Exactly 15 digits.) Tj ET
+1.000 1.000 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 602.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 610.00 Tm (Chassis Number) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 193.00 610.00 Tm (Exactly 17 alphanumeric characters.) Tj ET
+0.980 0.990 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 578.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 586.00 Tm (Purchase Date) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 193.00 586.00 Tm (Required and within allowed date range.) Tj ET
+1.000 1.000 1.000 rg 0.780 0.840 0.900 RG 0.50 w 52.00 554.00 480.00 24.00 re B
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 58.00 562.00 Tm (Start Date) Tj ET
+0.080 0.160 0.220 rg BT /F1 9 Tf 1 0 0 1 193.00 562.00 Tm (Required and used to calculate expiry.) Tj ET
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 516.00 Tm (Troubleshooting) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 498.00 Tm (-) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 498.00 Tm (If login fails, verify that the correct portal is selected before entering) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 484.00 Tm (credentials.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 468.00 Tm (-) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 468.00 Tm (If the premium is not visible, select the vehicle type and policy duration again.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 452.00 Tm (-) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 452.00 Tm (If invoice download does not start, ensure the backend is running on port 8079 and) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 438.00 Tm (frontend proxy is active.) Tj ET
+0.000 0.450 0.650 rg BT /F2 10 Tf 1 0 0 1 56.00 422.00 Tm (-) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 422.00 Tm (If database data is missing, restart the backend and verify the H2 file database) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 70.00 408.00 Tm (path.) Tj ET
+0.050 0.220 0.350 rg BT /F2 13 Tf 1 0 0 1 52.00 378.00 Tm (Support Notes) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 360.00 Tm (The application is designed for internal operational use. Admin users should maintain) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 346.00 Tm (underwriter accounts, while underwriters should maintain policy records accurately) Tj ET
+0.130 0.170 0.220 rg BT /F1 10 Tf 1 0 0 1 52.00 332.00 Tm (before creating, renewing, updating, or deleting policies.) Tj ET
+0.750 0.800 0.860 RG 0.50 w 52.00 44.00 m 543.00 44.00 l S
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 52.00 28.00 Tm (Transit - Insure Your Ride) Tj ET
+0.450 0.500 0.560 rg BT /F1 8 Tf 1 0 0 1 485.00 28.00 Tm (Page 11 of 11) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 26 0 R >>
+endobj
+xref
+0 28
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000191 00000 n 
+0000000261 00000 n 
+0000000336 00000 n 
+0000000404 00000 n 
+0000001724 00000 n 
+0000001870 00000 n 
+0000005848 00000 n 
+0000005994 00000 n 
+0000010272 00000 n 
+0000010420 00000 n 
+0000013364 00000 n 
+0000013512 00000 n 
+0000016422 00000 n 
+0000016570 00000 n 
+0000019507 00000 n 
+0000019655 00000 n 
+0000023246 00000 n 
+0000023394 00000 n 
+0000026421 00000 n 
+0000026569 00000 n 
+0000029517 00000 n 
+0000029665 00000 n 
+0000032659 00000 n 
+0000032807 00000 n 
+0000037033 00000 n 
+trailer
+<< /Size 28 /Root 1 0 R >>
+startxref
+37181
+%%EOF

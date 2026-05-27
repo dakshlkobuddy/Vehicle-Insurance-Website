@@ -1,0 +1,26 @@
+# Dependencies
+frontend/node_modules/
+
+# Angular build/cache output
+frontend/dist/
+frontend/.angular/
+
+# Spring Boot/Maven build output
+backend/target/
+
+# Local H2 database files
+backend/data/
+
+# Packaged archives and temporary files
+*.zip
+*.log
+*.tmp
+
+# Editor and local tool state
+.vscode/
+.idea/
+.github/java-upgrade/
+
+# OS files
+Thumbs.db
+.DS_Store
